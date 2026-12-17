@@ -23,3 +23,6 @@ Comparative analysis of U.S. and China GDP growth efficiency using economic data
 
 ### Workplace Shift Behavior Dashboard
 SQL-based project analyzing employee shift swap and scheduling behavior, built from workplace data and visualized in Tableau.
+
+### COVID Stringency and Employment Recovery
+BS Economics capstone: did stricter COVID-19 policies affect employment recovery in the lower 48 states? A difference-in-differences analysis in R using monthly state data from Jan 2015 to Dec 2025, comparing the 24 states with above-median average Stringency Index scores (Mar 2020 to Dec 2022) to the other 24, with state and month fixed effects and standard errors clustered by state.
